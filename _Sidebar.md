@@ -3,7 +3,7 @@
 3. [Tuples](tuples)
 4. [Types](types)
 5. [Typeclasses](typeclasses)
-6. [Patternmatching](pattern-matching)
+6. [Pattern matching](pattern-matching)
 7. [Guards](guards)
 8. [Where](where)
 9. [Let](let)
