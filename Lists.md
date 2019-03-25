@@ -1,5 +1,6 @@
 # Definition
 **`List`** is a homogeneous("any one type") data storage. List length can be changed. It stores several elements of the same type. It looks like this:
+
 ```hs 
 ghci > let lostNumbers = [4 ,8 ,15 ,16 ,23 ,48]
 ghci > lostNumbers
