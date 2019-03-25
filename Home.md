@@ -1,11 +1,12 @@
 # Welcome to my Haskell nodes
+> ⭐️ means the article exists
 
 ### 1. [How to install](how-to-install)
-### 2. [Lists](lists)
+### 2. [Lists ⭐️](lists)
 ### 3. [Tuples](tuples)
 ### 4. [Types](types)
 ### 5. [Typeclasses](typeclasses)
-### 6. [Pattern matching](pattern-matching)
+### 6. [Pattern matching ⭐️](pattern-matching)
 ### 7. [Guards](guards)
 ### 8. [Where](where)
 ### 9. [Let](let)
