@@ -14,4 +14,5 @@
 
 ----
 > ⭐️ means the article exists
+
 Based on a book "Learn You a Haskell for Great Good!" (Miran Lipovaca)
