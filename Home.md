@@ -6,7 +6,7 @@
 ### 4. [Types](types)
 ### 5. [Typeclasses](typeclasses)
 ### 6. [Pattern matching ⭐️](pattern-matching)
-### 7. [Guards](guards)
+### 7. [Guards ⭐️](guards)
 ### 8. [Where](where)
 ### 9. [Let](let)
 ### 10. [Case](case)
