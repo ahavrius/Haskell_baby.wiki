@@ -1,5 +1,4 @@
 # Welcome to my Haskell nodes
-> ⭐️ means the article exists
 
 ### 1. [How to install](how-to-install)
 ### 2. [Lists ⭐️](lists)
@@ -14,4 +13,5 @@
 ### 11. [Recursion](recursion)
 
 ----
+> ⭐️ means the article exists
 Based on a book "Learn You a Haskell for Great Good!" (Miran Lipovaca)
