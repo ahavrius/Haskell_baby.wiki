@@ -10,7 +10,7 @@
 ### 8. [Where](where)
 ### 9. [Let](let)
 ### 10. [Case](case)
-### 11. [Recursion](recursion)
+### 11. [Recursion ⭐️](recursion)
 
 ----
 > ⭐️ means the article exists
