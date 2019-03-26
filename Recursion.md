@@ -61,7 +61,7 @@ If you're not familiar with it [here](https://en.wikipedia.org/wiki/Quicksort) i
 
 Algo: A sorted empty list is an empty list. Now here comes the main algorithm: a sorted list is a list that has all the values smaller than (or equal to) the head of the list in front (and those values are sorted), then comes the head of the list in the middle and then come all the values that are bigger than the head (they’re also sorted).
 
-Let's try to do it!
+Let's code it recursively!
 
 ```hs
 quicksort :: (Ord a) => [a] -> [a] quicksort [] = []
