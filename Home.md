@@ -7,7 +7,7 @@
 ### 5. [Typeclasses](typeclasses)
 ### 6. [Pattern matching ⭐️](pattern-matching)
 ### 7. [Guards ⭐️](guards)
-### 8. [Where vs Let vs Case](where-vs-let-vs-case)
+### 8. [Where vs Let vs Case ⭐️](where-vs-let-vs-case)
 ### 9. [Recursion ⭐️](recursion)
 
 ----
