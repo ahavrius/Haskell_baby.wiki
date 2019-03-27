@@ -7,10 +7,8 @@
 ### 5. [Typeclasses](typeclasses)
 ### 6. [Pattern matching ⭐️](pattern-matching)
 ### 7. [Guards ⭐️](guards)
-### 8. [Where](where)
-### 9. [Let](let)
-### 10. [Case](case)
-### 11. [Recursion ⭐️](recursion)
+### 8. [Where vs Let vs Case](Where vs Let vs Case)
+### 9. [Recursion ⭐️](recursion)
 
 ----
 > ⭐️ means the article exists
